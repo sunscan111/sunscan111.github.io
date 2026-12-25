@@ -1,3 +1,22 @@
+import LocomotiveScroll from 'locomotive-scroll';
+
+const scroll = new LocomotiveScroll({
+    lenisOptions: {
+        lerp: 0.08,
+        smoothWheel: true
+    }
+});
+
+gsap.registerPlugin(ScrollTrigger);
+
+ScrollTrigger.refresh();
+
+// // Initialize GSAP
+// gsap.registerPlugin(ScrollTrigger);
+
+// // Refresh ScrollTrigger after initialization
+// ScrollTrigger.refresh();
+
 
 document.addEventListener("DOMContentLoaded", () => {
   // Footer year
